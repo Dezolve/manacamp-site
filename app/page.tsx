@@ -9,7 +9,7 @@ import { absoluteUrl, createMetadata, seo } from "@/app/seo";
 
 export const metadata: Metadata = createMetadata({
   description:
-    "Explore ManaCamp, a modern community platform for channels, DMs, presence, voice, video, screen sharing, bots, and live sessions across Windows and iOS.",
+    "Bring your gaming group together in ManaCamp. See who’s online, chat with friends, and jump into live voice and screen sharing sessions on Windows and iOS.",
   keywords: [
     ...seo.defaultKeywords,
     "community software",
