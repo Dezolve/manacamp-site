@@ -495,7 +495,7 @@ export const supportArticles: readonly SupportArticle[] = [
         ],
       },
       {
-        note: "Only download ManaCamp from manacamp.app or an official app-store listing.",
+        note: "Only download ManaCamp from manacamp.com or an official app-store listing.",
       },
     ],
   },
