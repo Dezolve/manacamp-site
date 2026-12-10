@@ -16,27 +16,25 @@ export default function CTASection() {
 
             <div className="relative px-5 sm:px-16 py-12 sm:py-20 text-center">
               <h2 className="text-3xl sm:text-6xl font-bold text-white mb-5 sm:mb-6 text-balance">
-                Ready to bring your{" "}
-                <span className="gradient-text">community together?</span>
+                Your next game night{" "}
+                <span className="gradient-text">starts here.</span>
               </h2>
               <p className="text-base sm:text-lg text-text-secondary max-w-xl mx-auto mb-8 sm:mb-10 leading-relaxed text-balance">
-                Download ManaCamp for Windows and start building a space for
-                channels, DMs, and sessions, with Premium options for Bots,
-                Groups, and 1080p screen share.
+                Create a channel, invite a few friends, and see what it feels like to have a place to hang out together. No need to move your entire community to try it.
               </p>
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4">
                 <Link
                   href="/download"
                   className="btn-primary w-full sm:w-auto px-7 sm:px-8 py-3.5 sm:py-4 rounded-full font-semibold text-base transition-all duration-200 flex items-center justify-center gap-2 hover:-translate-y-0.5"
                 >
-                  Get ManaCamp for Windows
+                  Get ManaCamp
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <Link
                   href="/support"
                   className="btn-secondary w-full sm:w-auto px-7 sm:px-8 py-3.5 sm:py-4 rounded-full font-semibold text-base transition-all duration-200 hover:-translate-y-0.5"
                 >
-                  Contact Support
+                  Need help getting started?
                 </Link>
               </div>
             </div>
