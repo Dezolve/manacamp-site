@@ -214,7 +214,7 @@ export default function SupportClient() {
                     send the support team an email.
                   </p>
                   <a
-                    href={`mailto:support@manacamp.app?subject=${encodeURIComponent("ManaCamp help request")}`}
+                    href={`mailto:support@manacamp.com?subject=${encodeURIComponent("ManaCamp help request")}`}
                     className="btn-primary inline-flex min-h-0 items-center gap-2 rounded-full px-5 py-3 text-sm font-semibold"
                   >
                     <Mail className="h-4 w-4" />
@@ -338,7 +338,7 @@ export default function SupportClient() {
                 </div>
                 <div className="flex flex-col gap-3 sm:flex-row lg:flex-col">
                   <a
-                    href={`mailto:support@manacamp.app?subject=${encodeURIComponent("ManaCamp support request")}`}
+                    href={`mailto:support@manacamp.com?subject=${encodeURIComponent("ManaCamp support request")}`}
                     className="btn-primary inline-flex min-h-0 items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold"
                   >
                     <Mail className="h-4 w-4" />
