@@ -54,7 +54,7 @@ No system is completely secure. We encourage you to use a strong, unique passwor
 - Object to or restrict processing of your information
 - Portability of your data
 
-To exercise these rights, contact us at privacy@manacamp.app.`,
+To exercise these rights, contact us at privacy@manacamp.com.`,
   },
 ] as const;
 
@@ -140,6 +140,6 @@ Use ManaCamp in good faith, respect boundaries, and help keep shared spaces usab
     title: "9. Questions",
     content: `If you have questions about these Community Guidelines, contact:
 
-legal@manacamp.app`,
+legal@manacamp.com`,
   },
 ] as const;
