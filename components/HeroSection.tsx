@@ -47,7 +47,7 @@ export default function HeroSection() {
           className="mb-4 sm:mb-5 flex justify-center lg:justify-start"
         >
           <div className="panel rounded-full px-4 py-2 text-xs sm:text-sm text-text-secondary border-[rgba(255,138,61,0.18)]">
-            Available now on Windows and iOS.
+            Windows and iOS available now
           </div>
         </motion.div>
 
@@ -70,8 +70,7 @@ export default function HeroSection() {
               transition={{ duration: 0.7, delay: 0.2 }}
               className="text-base sm:text-lg lg:text-xl text-text-secondary max-w-2xl mx-auto lg:mx-0 mb-8 sm:mb-10 leading-relaxed text-balance"
             >
-              ManaCamp brings channels, DMs, voice, video, screen sharing, bots,
-              and live sessions into one immersive space built for real-time communities.
+              A place to hang out with your friends, see who&apos;s online, and jump into the conversation. Bring your gaming group together for your next game night.
             </motion.p>
 
             <motion.p
@@ -80,7 +79,7 @@ export default function HeroSection() {
               transition={{ duration: 0.7, delay: 0.24 }}
               className="text-sm text-text-muted max-w-xl mx-auto lg:mx-0 -mt-2 mb-8 sm:mb-10"
             >
-              Premium features include Bots, Groups, and 1080p screen share, with more on the way.
+              Free download. Start with a few friends and make the space your own.
             </motion.p>
 
             <motion.div
@@ -113,7 +112,7 @@ export default function HeroSection() {
             >
               <span className="eyebrow-pill border-[rgba(255,153,86,0.22)]">Presence that feels live</span>
               <span className="eyebrow-pill">Voice, video, and sessions</span>
-              <span className="eyebrow-pill">Built for social spaces</span>
+              <span className="eyebrow-pill">Bring your friends</span>
             </motion.div>
           </div>
 
@@ -133,7 +132,7 @@ export default function HeroSection() {
                     <span className="h-2.5 w-2.5 rounded-full bg-[rgba(90,178,255,0.6)]" />
                     <span className="h-2.5 w-2.5 rounded-full bg-[rgba(123,97,255,0.45)]" />
                   </div>
-                  <span className="text-[10px] sm:text-xs uppercase tracking-[0.24em] sm:tracking-[0.28em] text-text-muted text-right">Live server</span>
+                  <span className="text-[10px] sm:text-xs uppercase tracking-[0.24em] sm:tracking-[0.28em] text-text-muted text-right">Example community</span>
                 </div>
 
                 <div className="grid grid-cols-[84px_minmax(0,1fr)] sm:grid-cols-[132px_minmax(0,1fr)] min-h-[360px] sm:min-h-[420px]">
@@ -165,7 +164,7 @@ export default function HeroSection() {
                     <div className="flex items-center justify-between px-3 sm:px-5 py-3 sm:py-4 border-b border-border-subtle bg-[rgba(11,18,35,0.78)] gap-3">
                       <div>
                         <p className="text-sm font-semibold text-white"># general</p>
-                        <p className="text-xs text-text-muted">42 members online</p>
+                        <p className="text-xs text-text-muted">4 friends online</p>
                       </div>
                       <div className="flex items-center gap-2">
                         <div className="rounded-full border border-[rgba(255,153,86,0.28)] bg-[rgba(255,138,61,0.12)] px-2.5 py-1 text-[10px] font-medium uppercase tracking-[0.2em] text-[rgba(255,194,153,0.9)]">
@@ -213,7 +212,7 @@ export default function HeroSection() {
                     <div className="flex flex-col items-start sm:flex-row sm:items-center justify-between gap-3 px-3 sm:px-5 py-3 sm:py-4 border-t border-border-subtle bg-[rgba(8,13,24,0.94)]">
                       <div className="flex items-center gap-2 text-[13px] sm:text-sm text-text-secondary">
                         <span className="h-2.5 w-2.5 rounded-full bg-emerald-400" />
-                        8 in voice, 3 screens live
+                        2 in voice, 1 screen live
                       </div>
                       <div className="rounded-full border border-[rgba(90,178,255,0.22)] bg-[rgba(90,178,255,0.08)] px-3 py-1.5 text-xs font-medium text-white">
                         Open session controls
@@ -234,7 +233,7 @@ export default function HeroSection() {
         >
           <Link href="#features" className="flex flex-col items-center gap-2">
             <span className="text-xs text-text-muted uppercase tracking-[0.3em]">
-              See Features
+              Explore ManaCamp
             </span>
             <motion.div
               animate={{ y: [0, 8, 0] }}
