@@ -3,7 +3,7 @@
 import ScrollReveal from "./ScrollReveal";
 import { ArrowUpRight, Smartphone, ShieldCheck } from "lucide-react";
 
-const contactEmail = "hello@manacamp.app";
+const contactEmail = "hello@manacamp.com";
 const subject = "ManaCamp Android Internal Testing Access";
 const body = "Hi! I'd like to request access to the ManaCamp Android internal test.\n\nGoogle Play account email: \n\nThanks!";
 const requestHref = `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
