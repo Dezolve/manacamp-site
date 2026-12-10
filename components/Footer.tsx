@@ -17,7 +17,12 @@ const footerLinks = {
     { href: "/terms", label: "Terms & Conditions" },
     { href: "/privacy", label: "Privacy Policy" },
   ],
-  Contact: [{ href: "mailto:hello@manacamp.app", label: "hello@manacamp.app" }],
+  Contact: [
+    { href: "mailto:hello@manacamp.com", label: "General inquiries" },
+    { href: "mailto:support@manacamp.com", label: "Email support" },
+    { href: "mailto:legal@manacamp.com", label: "Legal inquiries" },
+    { href: "mailto:privacy@manacamp.com", label: "Privacy inquiries" },
+  ],
 };
 
 export default function Footer() {
@@ -33,7 +38,7 @@ export default function Footer() {
               <BrandWordmark className="text-xl font-semibold" />
             </Link>
             <p className="text-sm text-text-secondary leading-relaxed">
-              A modern home for channels, chats, sessions, and community.
+              A place for friends to gather, chat, and share what they’re doing.
             </p>
             <div className="flex items-center gap-3 mt-4">
               <a
@@ -55,7 +60,7 @@ export default function Footer() {
                 <Github className="w-4 h-4" />
               </a>
               <a
-                href="mailto:hello@manacamp.app"
+                href="mailto:hello@manacamp.com"
                 className="panel w-8 h-8 rounded-full flex items-center justify-center text-text-muted hover:text-white hover:border-border-strong transition-colors"
                 aria-label="Email"
               >
