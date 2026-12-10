@@ -223,7 +223,7 @@ export default async function SupportArticlePage({ params }: SupportArticlePageP
               <div className="mt-10 border-t border-border-subtle pt-7">
                 <p className="mb-3 text-sm font-medium text-white">Did this guide leave something out?</p>
                 <a
-                  href={`mailto:support@manacamp.app?subject=${encodeURIComponent(`Help with: ${article.title}`)}`}
+                  href={`mailto:support@manacamp.com?subject=${encodeURIComponent(`Help with: ${article.title}`)}`}
                   className="inline-flex items-center gap-2 text-sm font-medium text-[rgb(182,224,255)] transition-colors hover:text-white"
                 >
                   <Mail className="h-4 w-4" />
