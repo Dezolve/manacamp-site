@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 
 const siteUrl = "https://manacamp.com";
 const siteName = "ManaCamp";
-const defaultTitle = "Channels, chat, voice, video, and sessions";
+const defaultTitle = "See who’s around. Join what’s happening.";
 const defaultDescription =
-  "ManaCamp is a modern community platform for channels, DMs, presence, voice, video, screen sharing, bots, and sessions on Windows and iOS.";
+  "ManaCamp is a place for friends and gaming communities to hang out, see who’s online, chat, and join live voice or screen sharing sessions on Windows and iOS.";
 const defaultKeywords = [
   "ManaCamp",
   "community platform",
@@ -33,10 +33,10 @@ export const seo = {
   iosAppId: "6761014896",
   organization: {
     name: siteName,
-    email: "hello@manacamp.app",
-    supportEmail: "support@manacamp.app",
-    legalEmail: "legal@manacamp.app",
-    privacyEmail: "privacy@manacamp.app",
+    email: "hello@manacamp.com",
+    supportEmail: "support@manacamp.com",
+    legalEmail: "legal@manacamp.com",
+    privacyEmail: "privacy@manacamp.com",
     sameAs: [
       "https://twitter.com/manacamp",
       "https://github.com/Dezolve",

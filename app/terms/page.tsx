@@ -137,7 +137,7 @@ Any disputes arising out of or relating to these Terms or your use of ManaCamp w
 
 If you have questions about these Terms, please contact:
 
-legal@manacamp.app`,
+legal@manacamp.com`,
   },
 ] as const;
 
