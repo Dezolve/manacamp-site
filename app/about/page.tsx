@@ -279,6 +279,41 @@ export default function AboutPage() {
           </div>
         </section>
 
+        <section id="meet-the-founder" className="section-divider py-10 sm:py-14 scroll-mt-24">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6">
+            <ScrollReveal>
+              <div className="panel-strong rounded-[1.75rem] border-[rgba(116,164,255,0.22)] px-6 py-8 sm:px-10 sm:py-10">
+                <p className="text-xs uppercase tracking-[0.28em] text-text-secondary">
+                  Meet the Founder
+                </p>
+                <h2 className="mt-4 text-2xl sm:text-4xl font-semibold text-white text-balance">
+                  Come say hello.
+                </h2>
+                <p className="mt-4 max-w-3xl text-sm sm:text-base leading-relaxed text-[rgb(184,199,232)]">
+                  I&apos;m Chad, the founder of ManaCamp. I&apos;d love to hear
+                  what you&apos;re playing, what brings your friends together,
+                  and what would make ManaCamp feel like home for your crew.
+                  Come share an idea, ask a question, or just hang out.
+                </p>
+                <p className="mt-3 text-sm text-text-secondary">
+                  — Chad Wessendorf
+                </p>
+                <div className="mt-7 flex flex-col sm:flex-row sm:items-center gap-3">
+                  <a
+                    href="https://app.manacamp.com/room/chat-with-the-founder"
+                    className="btn-primary inline-flex justify-center rounded-full px-7 py-3.5 text-base font-semibold transition-all duration-200 hover:-translate-y-0.5"
+                  >
+                    Chat with the Founder
+                  </a>
+                  <p className="text-sm leading-relaxed text-[rgb(154,171,206)]">
+                    Sign in or create an account to join the conversation.
+                  </p>
+                </div>
+              </div>
+            </ScrollReveal>
+          </div>
+        </section>
+
         <section className="section-divider pb-20 sm:pb-24 pt-8">
           <div className="max-w-5xl mx-auto px-4 sm:px-6">
             <ScrollReveal>
