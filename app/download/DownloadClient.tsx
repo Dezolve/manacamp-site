@@ -141,7 +141,7 @@ export default function DownloadClient() {
             <div className="relative">
               <div className="eyebrow-pill text-xs sm:text-sm mb-6 border-[rgba(90,178,255,0.24)] text-[rgb(182,224,255)]">
                 <BrandMark className="w-3.5 h-3.5 text-accent-primary" />
-                ManaCamp desktop delivery
+                ManaCamp for Windows
               </div>
 
               <h1 className="text-4xl sm:text-6xl font-semibold tracking-tight text-white max-w-[12ch] leading-[0.98] mb-5">
@@ -150,7 +150,7 @@ export default function DownloadClient() {
               </h1>
 
               <p className="text-base sm:text-lg text-text-secondary max-w-2xl leading-relaxed mb-8">
-                This page resolves the latest Windows release from the same public update feed used by the ManaCamp desktop app.
+                Your Windows installer will download automatically when it is ready. Open it, follow the setup prompts, and launch ManaCamp.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-8">
@@ -187,7 +187,7 @@ export default function DownloadClient() {
                     </p>
                     <p className="text-sm text-text-secondary">
                       {error
-                        ? "The public update feed is not available on this host yet."
+                        ? "We couldn't find the installer right now. Use the help link below if the problem continues."
                         : download
                           ? "If the download does not start automatically, use the manual button below."
                           : steps[stepIndex]}
@@ -233,7 +233,7 @@ export default function DownloadClient() {
                   }`}
                 >
                   <ArrowDownToLine className="w-4 h-4" />
-                  Download latest build
+                  Download Windows installer
                 </a>
                 <a
                   href={download?.manifestPath ?? DOWNLOADS_MANIFEST_URL}
@@ -242,7 +242,7 @@ export default function DownloadClient() {
                   className="btn-secondary inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-base font-semibold transition-all duration-200 hover:-translate-y-0.5"
                 >
                   <ExternalLink className="w-4 h-4" />
-                  View update manifest
+                  Technical download details
                 </a>
                 {error ? (
                   <Link
@@ -269,15 +269,19 @@ export default function DownloadClient() {
                   <ShieldCheck className="w-5 h-5 text-accent-primary" />
                 </div>
                 <div>
-                  <h2 className="text-lg font-semibold text-white">Reliable delivery</h2>
-                  <p className="text-sm text-text-secondary">One feed for the site and the desktop updater.</p>
+                  <h2 className="text-lg font-semibold text-white">After your download</h2>
+                  <p className="text-sm text-text-secondary">Get ready for your first game night.</p>
                 </div>
               </div>
-              <ul className="space-y-3 text-sm text-text-secondary leading-relaxed">
-                <li>The site resolves the installer from the public update manifest rather than hardcoding a versioned file name.</li>
-                <li>When the feed is updated, the download page automatically starts serving the newest installer.</li>
-                <li>The API returns production URLs from downloads.manacamp.com for both the manifest and installer.</li>
-              </ul>
+              <ol className="space-y-3 text-sm text-text-secondary leading-relaxed list-decimal pl-5">
+                <li>Open the downloaded installer and follow the setup prompts.</li>
+                <li>Launch ManaCamp and sign in or create your account.</li>
+                <li>Have an invitation? Reopen the original invite link and follow the join prompts. Otherwise, create a channel and invite your friends.</li>
+              </ol>
+              <div className="mt-4 flex flex-col gap-2 text-sm font-medium">
+                <Link href="/support/download-and-install-manacamp" className="text-accent-primary hover:text-white underline underline-offset-4">Installation help</Link>
+                <Link href="/support/create-your-account" className="text-accent-primary hover:text-white underline underline-offset-4">Account setup help</Link>
+              </div>
             </div>
 
             <div className="panel rounded-[1.5rem] p-5 sm:p-6">
