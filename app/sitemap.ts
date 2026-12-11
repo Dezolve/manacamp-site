@@ -12,25 +12,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: absoluteUrl("/"),
-      lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 1,
     },
     {
+      url: absoluteUrl("/about"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: absoluteUrl("/download"),
-      lastModified: new Date(),
       changeFrequency: "daily",
       priority: 0.9,
     },
     {
       url: absoluteUrl("/blog"),
-      lastModified: blogPosts[0] ? new Date(blogPosts[0].updated ?? blogPosts[0].date) : new Date(),
+      lastModified: blogPosts[0] ? new Date(blogPosts[0].updated ?? blogPosts[0].date) : undefined,
       changeFrequency: "weekly",
       priority: 0.8,
     },
     {
       url: absoluteUrl("/support"),
-      lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 0.8,
     },
