@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
-const siteUrl = "https://manacamp.com";
+const siteUrl = "https://www.manacamp.com";
 const siteName = "ManaCamp";
-const defaultTitle = "See who’s around. Join what’s happening.";
+const defaultTitle = "Gaming Chat & Voice for Friends";
 const defaultDescription =
   "ManaCamp is a place for friends and gaming communities to hang out, see who’s online, chat, and join live voice or screen sharing sessions on Windows and iOS.";
 const defaultKeywords = [
