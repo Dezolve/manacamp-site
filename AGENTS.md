@@ -9,6 +9,15 @@
 
 A local checkout, local dependency installation, Fractal or Desktop Commander is **not a prerequisite** for routine website development. Use local tooling only when a concrete task cannot be completed adequately through GitHub and Vercel; minimize remote calls.
 
+## Forge Visual QA
+
+For meaningful website UI changes, use the existing [Forge Visual QA pilot](https://github.com/Dezolve/Dezolve-Forge/tree/main/visual-qa) after the exact-head Vercel preview is READY. This is a targeted acceptance capability, not a new CI gate or a prerequisite for documentation-only edits. Use the reviewed Forge main revision and existing cached Playwright image on Fractal; do not install a separate browser stack or modify the live Forge worker. Follow the Forge runbook for image rebuilds and invocation.
+
+- Use Desktop Commander to invoke `visual-qa/Run-VisualQA.ps1` from a reviewed, isolated Forge checkout. For the public site use `-Target 'https://www.manacamp.com'`; for an exact authorized preview use its HTTPS origin and `-PreviewShareFromStdin` where authentication is required. Reuse the existing Vercel connector's deployment-specific access only after confirming the origin and finite expiry. Treat the share URL as sensitive; never put it in source, command-line arguments, screenshots, reports, or user-facing output. Connector input can be retained in authorized tool history, so this is not a secret-free transport. Do not disable protection, copy personal cookies, create permanent credentials, or rotate another person's share link without authorization. If approved access is unavailable, record the blocker.
+- The current pilot captures homepage and download guidance at 1440×900, 768×1024 and 390×844, checks overflow, page errors, mobile menu open/close and installer URL resolution, and intercepts the automatic installer request with an empty synthetic attachment. Review the JSON report and actual PNG screenshots using Desktop Commander's batched image read (image content blocks). Require the relevant guidance on the adoption preview; extend the reviewed probe deliberately when the target feature changes.
+- Distinguish actual product failures from harness failures; record cross-origin console errors and their known or unknown causes. Cropped guidance screenshots hide fixed navigation only during capture; inspect unmodified viewport and interaction screenshots where relevant. The probe is not proof of actual installer execution, native mobile behavior, accessibility conformance, full onboarding or authenticated product E2E. Preserve human experiential acceptance and required checks.
+- Keep calls proportionate: one scoped run, bounded result checks and one batch screenshot read where practical. Do not rebuild the cached image for every review. Verify cleanup and record exact preview SHA, tested Forge revision and acceptance results in the PR. After merge verify production deployment, domain assignment and relevant served content.
+
 ## Next.js compatibility
 
 <!-- BEGIN:nextjs-agent-rules -->
